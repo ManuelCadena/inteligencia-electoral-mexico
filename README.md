@@ -1,3 +1,5 @@
+> **Nota del Ecosistema:** Este repositorio público conserva la base de datos e ingeniería electoral INE/SICEE. La extensión privada de investigación doctoral (integrada con series macroeconómicas, `IMSAM-MX v3.0`, Salario Social Neto y reconciliación jerárquica `MinT` de 7 niveles) se consolida ahora en el Hub privado `ManuelCadena/observatorio-mexico-phd`.
+
 # Inteligencia Electoral México
 
 Dataset y modelos de **Deep Learning** y **NLP** para analizar resultados electorales históricos de México a partir de datos oficiales del **INE** (principalmente el SICEE).
